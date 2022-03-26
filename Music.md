@@ -31,6 +31,6 @@
 - **Cat With A Guitar:** Polaris General Theme
 - **Broken Toy / Broken Guitar:** Vs. Polaris ID
 - **Through Cracks In The Sidewalk:** Eden General Theme
-- **Wall of Thorns:** Vs. Eden
-- **Bloom:** Vs. Eden ID
-- **People Into Chess Peices:** Vs. Eden's Garden
+- **Wall of Thorns:** Vs. Eden ID 1
+- **Bloom:** Vs. Eden ID 2
+- **People Into Chess Peices:** Vs. Snake
