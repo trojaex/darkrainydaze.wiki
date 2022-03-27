@@ -27,7 +27,7 @@
 - **Second Seraph:** Jirou General Theme, Unused
 - **Blazing Lily:** Vs. Kiyoshi ID
 - **Proscenium:** Astral General Theme
-- ***Wandelprobe:** Vs. Astral ID
+- **Wandelprobe:** Vs. Astral ID
 - **Cat With A Guitar:** Polaris General Theme
 - **Broken Toy / Broken Guitar:** Vs. Polaris ID
 - **Through Cracks In The Sidewalk:** Eden General Theme
